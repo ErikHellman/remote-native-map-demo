@@ -21,7 +21,13 @@
         "backgroundColor": "#ffffff"
       },
       "edgeToEdgeEnabled": true,
-      "predictiveBackGestureEnabled": false
+      "predictiveBackGestureEnabled": false,
+      "config": {
+        "googleMaps": {
+          "apiKey": "AIzaSyAt9jkKgAXHgYc2l023mAwjhgva6JT9knU"
+        }
+      },
+      "package": "com.anonymous.reactnativemapdemo"
     },
     "web": {
       "favicon": "./assets/favicon.png"
